@@ -168,7 +168,7 @@ https://techandeat.online/sliv/stream.m3u8?id=1000009253
 https://e77bef9b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfU29ueUtBTF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-name="Sony Marathi" tvg-logo="https://i.postimg.cc/mZ6Xz0ds/Hridoy-TV-pro-(19).webp" group-title="Indian Hindi",Sony Marathi
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009259
+http://sonyliv.sm-iptv.xyz/sony_marathi/index.m3u8
 #EXTINF:-1 tvg-name="Sony Pix" tvg-logo="https://i.postimg.cc/yYTkD4Z5/20251222-213710.png" group-title="Indian Hindi",Sony Pix
 #EXTVLCOPT:http-referrer=https://techandeat.online
 https://toffee.sm-monirul-islam-rs.workers.dev/sony_pix_hd/index.m3u8
@@ -246,16 +246,16 @@ http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
 http://103.114.11.37:8081/Star-select-2/index.m3u8?token=sbox
 #EXTINF:-1 tvg-name="Sony Ten 1" tvg-logo="https://i.postimg.cc/cH2Cc7zX/20250529-122631.png" group-title="Sports",Sony Ten 1
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009276
+http://sonyliv.sm-iptv.xyz/sony_ten_1/index.m3u8
 #EXTINF:-1 tvg-name="Sony Ten 2" tvg-logo="https://i.postimg.cc/x12k7R1Z/20250529-122855.png" group-title="Sports",Sony Ten 2
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009277
+http://sonyliv.sm-iptv.xyz/sony_ten_2_hd/index.m3u8
 #EXTINF:-1 tvg-name="Sony Ten 3" tvg-logo="https://i.postimg.cc/vH9g3jb9/20250529-123011.png" group-title="Sports",Sony Ten 3
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009278
+http://sonyliv.sm-iptv.xyz/sony_ten_3_hd/index.m3u8
 #EXTINF:-1 tvg-name="Sony Ten 5" tvg-logo="https://i.postimg.cc/kMLRN93q/20250529-123147.png" group-title="Sports",Sony Ten 5
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009275
+http://sonyliv.sm-iptv.xyz/sony_ten_5_hd/index.m3u8
 #EXTINF:-1 tvg-name="BeiN Sports 1" tvg-logo="https://i.postimg.cc/855N9Fv9/20250529-125601.png" group-title="Sports",BeiN Sports 1
 http://27.124.71.27/beIN_Sports_1/index.m3u8
 #EXTINF:-1 tvg-name="BeiN Sports 2" tvg-logo="https://i.postimg.cc/RFD4BMQF/20250529-125806.png" group-title="Sports",BeiN Sports 2
