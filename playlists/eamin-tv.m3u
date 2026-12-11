@@ -43,7 +43,7 @@ http://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 #EXTINF:-1 tvg-name="Banglavision" tvg-logo="https://i.postimg.cc/JzGFfbYb/20250529-072833.png" group-title="Bangla",Banglavision
 https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
 #EXTINF:-1 tvg-name="Channel i" tvg-logo="https://i.postimg.cc/J47vqwbY/20250529-101717.png" group-title="Bangla",Channel i
-https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
+https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 tvg-name="Me Tv" tvg-logo="https://i.postimg.cc/j2hVjtyP/20250529-103904.png" group-title="Bangla",Me Tv
 https://iptvbd.live/metv1080/1080.m3u8
 #EXTINF:-1 tvg-name="Deepto" tvg-logo="https://i.postimg.cc/9XPHbts0/20250529-103607.png" group-title="Bangla",Deepto
@@ -73,17 +73,17 @@ https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8
 #EXTINF:-1 tvg-name="Ekushe TV" tvg-logo="https://i.postimg.cc/L6R2F0jj/20250529-105209.png" group-title="Bangla",Ekushe TV
 https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8
 #EXTINF:-1 tvg-name="Nexus TV" tvg-logo="https://i.postimg.cc/XvZ0gM06/20250529-104547.png" group-title="Bangla",Nexus TV
-https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
+https://toffee.sm-monirul-islam-rs.workers.dev/nexus_tv/index.m3u8
 #EXTINF:-1 tvg-name="Ekhon TV" tvg-logo="https://i.postimg.cc/sggzvQ6X/20250529-105045.png" group-title="Bangla",Ekhon TV
-https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8
+https://toffee.sm-monirul-islam-rs.workers.dev/ekhon_tv/index.m3u8
 #EXTINF:-1 tvg-name="Enter TV" tvg-logo="https://i.postimg.cc/g06jByt1/entertv.jpg" group-title="Bangla",Enter TV
 https://live1.entertv.com.bd/entertv/index.m3u8
 #EXTINF:-1 tvg-name="Bangla Tv" tvg-logo="https://i.postimg.cc/tTWQLhTr/20250529-104243.png" group-title="Bangla",Bangla Tv
-https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
+https://toffee.sm-monirul-islam-rs.workers.dev/bangla_tv/index.m3u8
 #EXTINF:-1 tvg-name="Mohona Tv" tvg-logo="https://i.postimg.cc/CKWpPvFB/20250529-104420.png" group-title="Bangla",Mohona Tv
 https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
 #EXTINF:-1 tvg-name="Bijoy Tv" tvg-logo="https://i.postimg.cc/3xfTp8VZ/20250529-104739.png" group-title="Bangla",Bijoy Tv
-https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
+https://toffee.sm-monirul-islam-rs.workers.dev/bijoy_tv/index.m3u8
 #EXTINF:-1 tvg-name="Ananda Tv" tvg-logo="https://i.postimg.cc/yYV4b3zP/20250529-103431.png" group-title="Bangla",Ananda Tv
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
 #EXTINF:-1 tvg-name="My Tv" tvg-logo="https://i.postimg.cc/HxGF4V2b/20250529-103226.png" group-title="Bangla",My Tv
@@ -143,21 +143,21 @@ https://toffee.sm-monirul-islam-rs.workers.dev/zee_bollywood/index.m3u8
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 tvg-name="Sony Television HD" tvg-logo="https://i.postimg.cc/0yDQ0JGC/20250529-131726.png" group-title="Indian Hindi",Sony Television HD
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009246
+https://toffee.sm-monirul-islam-rs.workers.dev/sony_entertainment_television/index.m3u8
 #EXTINF:-1 tvg-name="Sony Max" tvg-logo="https://i.postimg.cc/zX9vhkhB/20250529-131834.png" group-title="Indian Hindi",Sony Max
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009249
+https://toffee.sm-monirul-islam-rs.workers.dev/sony_max/index.m3u8
 #EXTINF:-1 tvg-name="Sony Max HD" tvg-logo="https://i.postimg.cc/zX9vhkhB/20250529-131834.png" group-title="Indian Hindi",Sony Max HD
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009247
+https://toffee.sm-monirul-islam-rs.workers.dev/sony_max_hd/index.m3u8
 #EXTINF:-1 tvg-name="Sony Max 1" tvg-logo="https://i.postimg.cc/251DGH5w/20260930-231736.png" group-title="Indian Hindi",Sony Max 1
 http://live.balajibroadband.com:3500/live/3418.m3u8
 #EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://i.postimg.cc/KYbYqvJh/20250529-132238.png" group-title="Indian Hindi",Sony Max 2
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000044878
+https://toffee.sm-monirul-islam-rs.workers.dev/sony_max_2/index.m3u8
 #EXTINF:-1 tvg-name="Sony Sab HD" tvg-logo="https://i.postimg.cc/442mfGNp/20250529-132607.png" group-title="Indian Hindi",Sony Sab HD
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009248
+https://toffee.sm-monirul-islam-rs.workers.dev/sony_sab_hd/index.m3u8
 #EXTINF:-1 tvg-name="Sony Pal" tvg-logo="https://i.postimg.cc/rsHmQ1Yf/20250529-132755.png" group-title="Indian Hindi",Sony Pal
 #EXTVLCOPT:http-referrer=https://techandeat.online
 https://techandeat.online/sliv/stream.m3u8?id=1000009273
@@ -171,13 +171,13 @@ https://e77bef9b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2
 https://techandeat.online/sliv/stream.m3u8?id=1000009259
 #EXTINF:-1 tvg-name="Sony Pix" tvg-logo="https://i.postimg.cc/yYTkD4Z5/20251222-213710.png" group-title="Indian Hindi",Sony Pix
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009258
+https://toffee.sm-monirul-islam-rs.workers.dev/sony_pix_hd/index.m3u8
 #EXTINF:-1 tvg-name="Movies Now" tvg-logo="https://i.postimg.cc/pLWxtpML/20260402-212201.png" group-title="Indian Hindi",Movies Now
 http://27.124.71.27/Movies_Now/index.m3u8
 #EXTINF:-1 tvg-name="Star Movies HD" tvg-logo="https://i.postimg.cc/TYcpKMDZ/20251222-213635.png" group-title="Indian Hindi",Star Movies HD
-http://103.114.11.37:8081/Star-Movies/index.m3u8?token=scn
+http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
 #EXTINF:-1 tvg-name="Star Movies Select" tvg-logo="https://i.postimg.cc/X704Qs2Y/20260402-212800.png" group-title="Indian Hindi",Star Movies Select
-http://103.114.11.37:8081/Star-movies-select/index.m3u8?token=scn
+http://103.114.11.37:8081/Star-movies-select/index.m3u8?token=sbox
 #EXTINF:-1 tvg-name="Hum TV" tvg-logo="https://i.postimg.cc/RFXqn515/20250529-132912.png" group-title="Indian Hindi",Hum TV
 https://toffee.sm-monirul-islam-rs.workers.dev/hum/index.m3u8
 #EXTINF:-1 tvg-name="Gold Mines" tvg-logo="https://static.wikia.nocookie.net/jhmovie/images/7/7b/Goldmines_logo.png/revision/latest/scale-to-width-down/360?cb=20240404141630" group-title="Indian Hindi",Gold Mines
@@ -198,7 +198,7 @@ https://toffee.sm-monirul-islam-rs.workers.dev/discovery_kids/index.m3u8
 https://toffee.sm-monirul-islam-rs.workers.dev/cartoon_network_hd/index.m3u8
 #EXTINF:-1 tvg-name="Sony YAY" tvg-logo="https://i.postimg.cc/wBbj6c9g/20250529-115914.png" group-title="Kids",Sony YAY
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000001971
+https://toffee.sm-monirul-islam-rs.workers.dev/sony_yay/index.m3u8
 #EXTINF:-1 tvg-name="Sangeet Bangla" tvg-logo="https://i.postimg.cc/pdddb1bs/20250529-120025.png" group-title="Music",Sangeet Bangla
 https://cdn.pishow.tv/ott/live/1143/master.m3u8
 #EXTINF:-1 tvg-name="Mon TV" tvg-logo="https://i.postimg.cc/7ZGrsyS2/20260913-093200.png" group-title="Music",Mon TV
